@@ -2,13 +2,13 @@
 
 MSc Computer Science at Queen Mary University of London (finishing Sept 2027), BSc Maths & Economics before that. CEO & co-founder at [Vasmio](https://vasmio.com).
 
-![Open to 2027 Grad & Internships](https://img.shields.io/badge/2027_Roles-Open_to_Grad_%26_Internships-238636?style=flat&labelColor=21262d) [![Vasmio](https://img.shields.io/badge/Startup-vasmio.com-30363d?style=flat&labelColor=21262d)](https://vasmio.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/vudaodev/)
+[![Open to 2027 Grad & Internships](https://img.shields.io/badge/2027_Roles-Open_to_Grad_%26_Internships-238636?style=flat&labelColor=21262d)](https://www.linkedin.com/in/vudaodev/) [![Vasmio](https://img.shields.io/badge/Startup-vasmio.com-30363d?style=flat&labelColor=21262d)](https://vasmio.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/vudaodev/)
 
 ---
 
 ### What I'm Involved In
 
-- **Vasmio:** CEO & co-founder, building [Moneywell Town](https://moneywelltown.com).
+- **Vasmio:** Building [Moneywell Town](https://moneywelltown.com).
 - **BMLL:** Incoming Software Engineering Intern (Feb 2027).
 - **Rimes:** AI Engineering Intern (Oct 2026); AI Agents & Evals.
 - **Time to Give Network:** Volunteer software engineer contributing to v2 of a charity skills-bidding platform.
@@ -24,7 +24,7 @@ MSc Computer Science at Queen Mary University of London (finishing Sept 2027), B
 <td width="50%" valign="top">
 <p><a href="https://moneywelltown.com"><img src="./assets/moneywelltown.gif" width="100%" alt="Moneywell Town walkthrough GIF" /></a></p>
 <h3>Moneywell Town</h3>
-<p>A retro handheld-style browser game teaching UK teenagers personal finance (tax, credit, saving, mortgages, scams) through 144 illustrated diagrams, quiz battles, spaced repetition, and Skipper, a Claude-powered guide. Won the Work in Fintech AI Summit and Finance Magnates Finals, placed 2nd at the OpenAI × QMUL Project Showcase, exhibited as an ALPHA startup at Web Summit Lisbon, and featured on the Harrington Starr podcast.</p>
+<p>A retro browser game teaching UK teens personal finance through illustrated lessons, quiz battles, spaced repetition, and Skipper (Claude AI). Won Work in Fintech &amp; Finance Magnates Finals, 2nd at OpenAI × QMUL, ALPHA startup at Web Summit Lisbon, and Harrington Starr podcast.</p>
 <p><sub>TypeScript · React · Vite · Claude AI</sub></p>
 <p><a href="https://moneywelltown.com"><img src="https://img.shields.io/badge/Play_Live_%E2%86%97-238636?style=flat" alt="Play Live" /></a> <a href="https://github.com/MoneywellTown"><img src="https://img.shields.io/badge/GitHub_Org-30363d?style=flat" alt="GitHub Org" /></a> <a href="https://vasmio.com"><img src="https://img.shields.io/badge/Vasmio-30363d?style=flat" alt="Vasmio" /></a></p>
 </td>
