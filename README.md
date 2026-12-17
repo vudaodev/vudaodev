@@ -27,7 +27,7 @@ MSc Computer Science at Queen Mary University of London (finishing Sept 2027), B
 
 <table>
 <tr>
-<td colspan="2" width="100%" valign="top">
+<td width="50%" valign="top">
 <a href="https://moneywelltown.com">
 <img src="./assets/moneywelltown.gif" width="100%" alt="Moneywell Town walkthrough GIF" />
 </a>
@@ -38,8 +38,6 @@ A retro handheld-style browser game teaching UK teenagers personal finance (tax,
 <br />
 <sub><code>TypeScript</code> · <code>React</code> · <code>Vite</code> · <code>Claude AI</code> &nbsp;|&nbsp; <a href="https://moneywelltown.com">Play Live</a> · <a href="https://github.com/MoneywellTown">GitHub Org</a> · <a href="https://vasmio.com">Vasmio</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://prompt-battle-umber.vercel.app/">
 <img src="./assets/prompt-battle.gif" width="100%" alt="Prompt Battle walkthrough GIF" />
@@ -51,6 +49,8 @@ A retro handheld-style browser game teaching UK teenagers personal finance (tax,
 <br />
 <sub><code>TypeScript</code> · <code>React</code> · <code>Multi-LLM</code> · <code>ElevenLabs</code> &nbsp;|&nbsp; <a href="https://prompt-battle-umber.vercel.app/">Play</a> · <a href="https://github.com/vudaodev/prompt-battle">Code</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://bookshelfie.co.uk">
 <img src="./assets/bookshelfie.gif" width="100%" alt="Bookshelfie iOS app walkthrough GIF" />
@@ -62,9 +62,7 @@ An offline-first iPhone reading tracker with no accounts or streak pressure. Cus
 <br />
 <sub><code>Swift</code> · <code>SwiftUI</code> · <code>SwiftData</code> · <code>Claude AI</code> &nbsp;|&nbsp; <a href="https://bookshelfie.co.uk">bookshelfie.co.uk</a></sub>
 </td>
-</tr>
-<tr>
-<td colspan="2" width="100%" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/vudaodev/fraud-radar">
 <img src="./assets/fraud-radar.gif" width="100%" alt="Fraud Radar API walkthrough GIF" />
 </a>
