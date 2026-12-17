@@ -12,7 +12,7 @@ MSc Computer Science at Queen Mary University of London (finishing Sept 2027), B
 - **BMLL:** Incoming Software Engineering Intern (Feb 2027).
 - **Rimes:** AI Engineering Intern (Oct 2026); AI Agents & Evals.
 - **Time to Give Network:** Volunteer software engineer contributing to v2 of a charity skills-bidding platform.
-- **Queen Mary:** MSc CS (83.5% Year 1 average), Course Rep, and ran a 100+ member study community.
+- **Queen Mary:** MSc CS (83.5% Year 1 average), Course Rep, and hosted 30+ events (socials and study sessions).
 - **Other:** Run a service business remotely with a team of 5, freelance web dev on the side, AWS Cloud & AI Practitioner certified. Currently reading *Designing Data-Intensive Applications*.
 
 ---
