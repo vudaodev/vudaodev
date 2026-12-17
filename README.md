@@ -1,14 +1,8 @@
-<div align="center">
-
 # Vu Dao
 
 MSc Computer Science at Queen Mary University of London (finishing Sept 2027), BSc Maths & Economics before that. CEO & co-founder at [Vasmio](https://vasmio.com).
 
-**Open to 2027 software engineering graduate and internship roles.**
-
-[Vasmio](https://vasmio.com) · [LinkedIn](https://www.linkedin.com/in/vudaodev/)
-
-</div>
+![Open to 2027 Grad & Internships](https://img.shields.io/badge/2027_Roles-Open_to_Grad_%26_Internships-238636?style=flat&labelColor=21262d) [![Vasmio](https://img.shields.io/badge/Startup-vasmio.com-30363d?style=flat&labelColor=21262d)](https://vasmio.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/vudaodev/)
 
 ---
 
@@ -16,8 +10,8 @@ MSc Computer Science at Queen Mary University of London (finishing Sept 2027), B
 
 - **Vasmio:** CEO & co-founder, building [Moneywell Town](https://moneywelltown.com).
 - **BMLL:** Incoming Software Engineering Intern (Feb 2027).
-- **Rimes:** AI Engineering Intern (Oct 2026); AI Agents & Evals
-- **Time to Give Network:** Volunteer software engineer contributing to v2 of a charity skills-bidding platform (`FastAPI`, `PostgreSQL`, `React/TS`, `Docker`).
+- **Rimes:** AI Engineering Intern (Oct 2026); AI Agents & Evals.
+- **Time to Give Network:** Volunteer software engineer contributing to v2 of a charity skills-bidding platform.
 - **Queen Mary:** MSc CS (83.5% Year 1 average), Course Rep, and ran a 100+ member study community.
 - **Other:** Run a service business remotely with a team of 5, freelance web dev on the side, AWS Cloud & AI Practitioner certified. Currently reading *Designing Data-Intensive Applications*.
 
