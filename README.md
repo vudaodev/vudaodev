@@ -16,7 +16,7 @@ MSc Computer Science at Queen Mary University of London (finishing Sept 2027), B
 
 - **Vasmio:** CEO & co-founder, building [Moneywell Town](https://moneywelltown.com).
 - **BMLL:** Incoming Software Engineering Intern (Feb 2027).
-- **Rimes:** AI Engineering Intern (Oct 2026); built LLM workflows turning agent activity data into cited insights, plus deterministic and LLM-judge evals.
+- **Rimes:** AI Engineering Intern (Oct 2026); AI Agents & Evals
 - **Time to Give Network:** Volunteer software engineer contributing to v2 of a charity skills-bidding platform (`FastAPI`, `PostgreSQL`, `React/TS`, `Docker`).
 - **Queen Mary:** MSc CS (83.5% Year 1 average), Course Rep, and ran a 100+ member study community.
 - **Other:** Run a service business remotely with a team of 5, freelance web dev on the side, AWS Cloud & AI Practitioner certified. Currently reading *Designing Data-Intensive Applications*.
