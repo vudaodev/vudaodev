@@ -2,7 +2,7 @@
 
 MSc Computer Science at Queen Mary University of London (finishing Sept 2027), BSc Maths & Economics before that. CEO & cofounder at [Vasmio](https://vasmio.com). Based in London, focused on backend engineering, fintech, and AI.
 
-[![Open to 2027 Grad & Internships](https://img.shields.io/badge/2027_Roles-Open_to_Grad_%26_Internships-238636?style=flat&labelColor=21262d)](https://www.linkedin.com/in/vudaodev/) [![Vasmio](https://img.shields.io/badge/Startup-vasmio.com-30363d?style=flat&labelColor=21262d)](https://vasmio.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/vudaodev/)
+[![Open to 2027 Grad & Internships](https://img.shields.io/badge/2027_Roles-Open_to_Grad_%26_Internships-238636?style=flat&labelColor=21262d)](https://vudao.io) [![Portfolio](https://img.shields.io/badge/Portfolio-vudao.io-30363d?style=flat&labelColor=21262d)](https://vudao.io) [![Vasmio](https://img.shields.io/badge/Startup-vasmio.com-30363d?style=flat&labelColor=21262d)](https://vasmio.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/vudaodev/)
 
 ---
 
